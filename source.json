@@ -1,6 +1,16 @@
 {
   "owner": "crazy-max",
   "repo": "ghaction-github-status",
-  "version": "",
-  "url": "https://github.com/crazy-max/ghaction-github-status"
+  "version": "v5.1.0",
+  "commit_sha": "932ab9a351bb7d253906335c413511165765951a",
+  "url": "https://github.com/crazy-max/ghaction-github-status",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/crazy-max/ghaction-github-status/v5.1.0/sha256-7e56d8b2c533f25081c7fab7e6f750d76b4ea3740add028913e5db331ecc9d57.tar.gz",
+    "sha256": "7e56d8b2c533f25081c7fab7e6f750d76b4ea3740add028913e5db331ecc9d57",
+    "size_bytes": 530204
+  }
 }
