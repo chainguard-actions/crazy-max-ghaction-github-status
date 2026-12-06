@@ -13,6 +13,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v4.1.0 | [`v4.1.0`](https://github.com/chainguard-actions/crazy-max-ghaction-github-status/tree/v4.1.0) | [`6aadd1a`](https://github.com/crazy-max/ghaction-github-status/commit/6aadd1a8de5ca43c8e17a0633ef90e2178da5228) | [`HARDENING.md`](https://github.com/chainguard-actions/crazy-max-ghaction-github-status/blob/v4.1.0/HARDENING.md) |
 | v4.2.0 | [`v4.2.0`](https://github.com/chainguard-actions/crazy-max-ghaction-github-status/tree/v4.2.0) | [`fa6ac37`](https://github.com/crazy-max/ghaction-github-status/commit/fa6ac37620bc5d44b93e15caed498629665e9ff5) | [`HARDENING.md`](https://github.com/chainguard-actions/crazy-max-ghaction-github-status/blob/v4.2.0/HARDENING.md) |
 | v5.0.0 | [`v5.0.0`](https://github.com/chainguard-actions/crazy-max-ghaction-github-status/tree/v5.0.0) | [`f0ef9e1`](https://github.com/crazy-max/ghaction-github-status/commit/f0ef9e1cf727f9f76f8485f8c525fa03afc4ec02) | [`HARDENING.md`](https://github.com/chainguard-actions/crazy-max-ghaction-github-status/blob/v5.0.0/HARDENING.md) |
+| v5.1.0 | [`v5.1.0`](https://github.com/chainguard-actions/crazy-max-ghaction-github-status/tree/v5.1.0) | [`932ab9a`](https://github.com/crazy-max/ghaction-github-status/commit/932ab9a351bb7d253906335c413511165765951a) | [`HARDENING.md`](https://github.com/chainguard-actions/crazy-max-ghaction-github-status/blob/v5.1.0/HARDENING.md) |
 
 ## Privacy
 
